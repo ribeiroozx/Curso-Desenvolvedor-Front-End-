@@ -1,0 +1,21 @@
+body {
+    background-color:darkolivegreen;
+}
+
+h1 {
+    color:maroon;
+    font-family: 'Trebuchet MS';
+    font-size: 40px;
+}
+
+h2 {
+    color: rgb(228, 164, 87);
+    font-family: 'Lucida Sans';
+    font-size: 30px;
+}
+
+p {
+    color:rgb(78, 44, 20);
+    font-family: 'trebuchet MS';
+    font-size: 20px;
+}

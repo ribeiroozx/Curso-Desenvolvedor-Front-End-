@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+}
+
+body {
+    background-color: lightslategrey;
+    margin: 50px;
+}
+
+.titulo-geral {
+    color: rgb(202, 201, 201);
+    font-family: 'Trebuchet MS';
+    font-size: 40px;
+}
+
+.subtitulo-caes {
+    color:aliceblue;
+    font-family: 'Arial Black';
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.texto-caes {
+    color: rgb(41, 39, 39);
+    font-family: 'Verdana';
+    font-size: 20px;
+}
+
+.subtitulo-gatos {
+    color:aliceblue;
+    font-family: 'Arial Black';
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.texto-gatos {
+    color: rgb(41, 39, 39);
+    font-family: 'Verdana';
+    font-size: 20px;
+}

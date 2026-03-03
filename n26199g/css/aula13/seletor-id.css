@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: lightblue;
+    margin: 50px;
+}
+
+#titulo-principal {
+    color:darkslategrey;
+    font-family: 'Trebuchet MS';
+    font-size: 70px;
+    padding: 10px 0;
+}
+
+#subtitulo-tecnologia {
+    color: rgb(78, 78, 78);
+    font-family: 'Verdana';
+    padding: 0 0 10px 0;
+}
+
+#bloco-html {
+    color: lightslategray;
+    font-family: 'Courier New';    
+    margin-top: 10px;
+}
+
+#bloco-css {
+    color:darkcyan;
+    font-family: 'Arial';
+    margin-top: 10px;
+}
+
+#bloco-js {
+    color:darkolivegreen;
+    font-family: 'Tahoma';
+    margin-top: 10px;
+}

@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #080808;
+}
+
+#titulo-principal {
+    color: #c6c7ca;
+    font-family: 'Trebuchet MS';
+    font-size: 50px;
+    padding: 20px 10px 20px 40px;
+}
+
+#subtitulo-principal {
+    color: #AE8875;
+    font-family: 'Trebuchet MS';
+    font-size: 30px;
+    padding: 20px 10px 20px 40px;
+}
+
+.texto {
+    color: #7F8086;
+    font-family: 'Roboto';
+    font-size: 20px;
+    padding: 30px 50px 30px 40px;
+}

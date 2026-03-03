@@ -1,0 +1,55 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    line-height: 1.8;
+    margin: 20px;
+    padding: 10px;
+}
+
+/* Estilização da lista principal (Nível 1) */
+ul {
+    list-style-type: square;
+    color: #2c3e50;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Estilização da lista principal */
+ul > li {
+    font-size: 1.2em;
+    color: #e67e22;
+}
+
+/* Estilização de sublistas (Nível 2) 
+   Aqui mudamos o ícone e a fonte para os nomes das frutas*/
+ul ul {
+    list-style-type: circle;
+    font-weight: normal;
+    margin-left: 25px;
+}
+
+ul ul li {
+    font-size: 1rem;
+    color: #7f8c8d;
+    list-style-type: "😋";
+}
+
+
+/* Estilização de lista ordenadas */
+ol {
+    list-style-type: decimal-leading-zero;
+    color: #c0392b;
+    padding-left: 40px;
+}
+
+.citricas li {
+    list-style-type: "🍋";
+}
+
+.vermelhas li {
+    list-style-type: "🍒";
+}
+
+.nozes li {
+    list-style-type: "🌰";
+}
